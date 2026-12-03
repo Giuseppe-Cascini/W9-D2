@@ -1,17 +1,22 @@
-import { Container, Row, Col } from 'react-bootstrap'
+import { Container, Row, Col, Card } from 'react-bootstrap'
 import './App.css'
 import Header from './components/fixedComponents/Header'
 import Footer from './components/fixedComponents/Footer'
 import Welcome from './components/fixedComponents/Welcome'
+import Books from './components/Books'
 
 function App() {
-  
+
 
   return (
     <>
-      <Header/>
-      <Welcome/>
-      <Footer/>
+      <Header />
+      <Container as= "main">
+        <Welcome />
+        <Books />
+      </Container>
+
+      <Footer />
     </>
   )
 }
