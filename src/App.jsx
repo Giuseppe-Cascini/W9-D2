@@ -4,6 +4,7 @@ import Header from './components/fixedComponents/Header'
 import Footer from './components/fixedComponents/Footer'
 import Welcome from './components/fixedComponents/Welcome'
 import Books from './components/Books'
+import fantasy from './data/fantasy.json'
 
 function App() {
 
@@ -13,9 +14,8 @@ function App() {
       <Header />
       <Container as= "main">
         <Welcome />
-        <Books />
+        <Books  Books={fantasy}/>
       </Container>
-
       <Footer />
     </>
   )
